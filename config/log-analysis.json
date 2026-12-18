@@ -1,0 +1,12 @@
+{
+  "log_root": "/var/log/remote",
+  "report_dir": "/var/log/log-monitor",
+  "failed_login_threshold": 5,
+  "lookback_hours": 24,
+  "include_patterns": [
+    "*.log",
+    "auth.log",
+    "syslog",
+    "messages"
+  ]
+}

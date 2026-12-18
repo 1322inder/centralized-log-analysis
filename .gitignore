@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.env
+reports/*
+!reports/.gitkeep
+*.bak
+*.swp
+.DS_Store

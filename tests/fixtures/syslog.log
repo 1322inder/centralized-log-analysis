@@ -1,0 +1,3 @@
+Dec 17 10:04:01 node-a systemd[1]: Started OpenSSH server.
+Dec 17 10:05:01 node-a kernel: critical: example lab test event
+Dec 17 10:06:01 node-a app[220]: ERROR: example application failure

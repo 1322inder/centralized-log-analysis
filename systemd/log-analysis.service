@@ -1,0 +1,11 @@
+[Unit]
+Description=Project 03 centralized log analysis
+After=rsyslog.service
+Wants=rsyslog.service
+
+[Service]
+Type=oneshot
+ExecStart=/opt/log-monitor/scripts/run-analysis.sh
+User=root
+Group=adm
+Nice=10
